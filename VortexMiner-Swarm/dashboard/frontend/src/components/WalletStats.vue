@@ -1,17 +1,12 @@
 <template>
-  <div class="chart-box">
-    <h3>Canli Hashrate</h3>
-    <canvas id="hashChart"></canvas>
+  <div class="wallet-stats">
+    <h3>Cuzdan Durumu</h3>
+    <p>Toplam Kazanc: {{ balance }} BTC</p>
+    <p>Platform Payi: %20</p>
   </div>
 </template>
 
 <script setup>
-import { onMounted } from "vue";
-
-onMounted(() => {
-  const ctx = document.getElementById("hashChart");
-  if (ctx) {
-    // Grafik kutuphanesi (Chart.js) entegrasyonu icin hazir alan
-  }
-});
+import { ref } from "vue";
+const balance = ref(0.0);
 </script>
