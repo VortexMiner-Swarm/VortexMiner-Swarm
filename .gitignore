@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==================== PROJE ÖZEL ====================
+
+# Hassas bilgiler (Wi-Fi, cüzdan, seed)
+secrets.h
+config.h
+*.env
+*.key
+*.pem
+
+# Arduino / PlatformIO derleme çıktıları
+.pio/
+.pioenvs/
+.piolibdeps/
+*.bin
+*.elf
+*.hex
+*.map
+
+# VS Code ayarları
+.vscode/
+*.code-workspace
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Loglar
+*.log
